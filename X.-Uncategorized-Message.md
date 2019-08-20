@@ -14,6 +14,10 @@ Properties regarding hair length by RCL_circuit:
 
 ![](https://cdn.discordapp.com/attachments/447116603591622666/548934500621484057/kk02241901.png)
 
-How to setup Monobehaviour by Anon11#3220:
+How to setup Monobehaviour by Anon11#3220(Discord):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/550037170497388574
+
+Introduction to usual Unity Toon Shader by xm007#5145(Discord):
+
+https://discordapp.com/channels/447114928785063977/447116603591622666/593754867734937620
