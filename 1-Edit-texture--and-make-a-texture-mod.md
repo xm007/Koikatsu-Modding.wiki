@@ -23,3 +23,7 @@ https://discordapp.com/channels/447114928785063977/447116603591622666/5502954243
 How to make material detail texture for KK in Photoshop from Creamstar#2433(Discord):
 
 https://www.youtube.com/watch?v=NI9EPj-f3i8
+
+Painting Eye-Lashes in 2d by enimaroah(Hongfire):
+
+http://www.hongfire.com/forum/forum/hentai-lair/hf-modding-translation/5925073-illusion-koikatu-koikatsu-%E3%82%B3%E3%82%A4%E3%82%AB%E3%83%84%EF%BC%81-trial-and-game-modding-discussion?p=6767324#post6767324
