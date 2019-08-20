@@ -14,4 +14,6 @@ Use of the textures by essu#1145(Discord):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/544143251951583233
 
+Properties regarding hair length by RCL_circuit:
 
+![](https://cdn.discordapp.com/attachments/447116603591622666/548934500621484057/kk02241901.png)
