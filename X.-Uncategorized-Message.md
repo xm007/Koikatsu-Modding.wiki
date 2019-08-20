@@ -10,6 +10,10 @@ Add extra bones to a clothes with ModBoneImplanter by xm007#5145(Discord):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/543722274717433896
 
+Using Unity Editor to add ParticleSystem by RCL_circuit:
+
+https://discordapp.com/channels/447114928785063977/447116603591622666/553975861133443077
+
 Properties regarding hair length by RCL_circuit:
 
 ![](https://cdn.discordapp.com/attachments/447116603591622666/548934500621484057/kk02241901.png)
