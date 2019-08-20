@@ -14,4 +14,6 @@ Properties regarding hair length by RCL_circuit:
 
 ![](https://cdn.discordapp.com/attachments/447116603591622666/548934500621484057/kk02241901.png)
 
-![](https://cdn.discordapp.com/attachments/447116603591622666/550037169931288589/2019-02-26_09-48-27.webm)
+How to setup Monobehaviour by Anon11#3220:
+
+https://discordapp.com/channels/447114928785063977/447116603591622666/550037170497388574
