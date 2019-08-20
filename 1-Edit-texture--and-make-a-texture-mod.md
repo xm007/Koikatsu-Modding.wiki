@@ -1,5 +1,9 @@
 Useful links:
 
+Use of the textures by essu#1145(Discord):
+
+https://discordapp.com/channels/447114928785063977/447116603591622666/544143251951583233
+
 Normalmap studies from ymgpt#2373(Discord):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/549436455907229697
