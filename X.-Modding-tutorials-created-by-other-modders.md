@@ -1,15 +1,3 @@
-## Production cycle by enimaroah(Hongfire)
-1. export something
-2. import in your 3d editor
-3. minimal or trivial single change, e.g. pull a vertex a good deal away from its original position
-4. export
-5. in Sb3UGS import and replace the original, save
-6. test in game / poser
-
-## Create .zipmod and steps by Bepis(github):
-
-https://github.com/bbepis/BepisPlugins/wiki/Creating-.zip-mods
-
 ## Hair Accessory Guide/Item Porting Guide/Koikatsu to EmotionCreators Porting Guide/NormalMap Editing Guide by Deathweasel(github)aka Anon11(Discord):
 
 https://github.com/DeathWeasel1337/KK_Plugins/wiki/Hair-Accessory-Guide
