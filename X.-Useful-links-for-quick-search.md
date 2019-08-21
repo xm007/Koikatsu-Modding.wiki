@@ -1,5 +1,5 @@
 # Beginner tutorials create by other
-## Production cycle by enimaroah(Hongfire)
+## Production cycle by enimaroah(Hongfire):
 1. export something
 2. import in your 3d editor
 3. minimal or trivial single change, e.g. pull a vertex a good deal away from its original position
@@ -99,7 +99,7 @@ https://discordapp.com/channels/447114928785063977/447116603591622666/5401108306
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/548963897328140298
 
-## KK Clothes Position Correction by enimaroah(Hongfire)
+## KK Clothes Position Correction by enimaroah(Hongfire):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/515496300251447326
 
