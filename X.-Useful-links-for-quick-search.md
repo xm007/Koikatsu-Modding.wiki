@@ -55,7 +55,7 @@ http://www.hongfire.com/forum/forum/hentai-lair/hf-modding-translation/5925073-i
 
 # Animation and Poses
 
-## More Poses for the Maker by enimaroah:
+## More Poses for the Maker by enimaroah(Hongfire):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/550817170460901400
 
@@ -91,11 +91,11 @@ https://discordapp.com/channels/447114928785063977/476358846764548137/6051823193
 
 # Uncategorized links
 
-## Head re-location for making hair by enimaroah(Hongfire)
+## Head re-location for making hair by enimaroah(Hongfire):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/540110830683947010
 
-## Searching for original items by enimaroah(Hongfire)
+## Searching for original items by enimaroah(Hongfire):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/548963897328140298
 
