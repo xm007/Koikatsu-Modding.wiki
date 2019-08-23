@@ -110,6 +110,10 @@ https://discordapp.com/channels/447114928785063977/447116603591622666/5154963002
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/540103102729158659
 
+## Generate thumbnails for KK_QuickAccessBox by ManlyMarco#7309(Discord)
+
+https://github.com/ManlyMarco/KK_QuickAccessBox#how-to-add-thumbnails-for-your-items
+
 ## Add extra bones to a clothes with ModBoneImplanter by xm007#5145(Discord):
 
 https://discordapp.com/channels/447114928785063977/447116603591622666/543722274717433896
